@@ -1,4 +1,4 @@
-Last modified 9th October 2026.
+Last modified 30th December 2026.
 
 These Terms of Service and Privacy Policy apply to all the Discord bots operated by the RPG Army team (together, the "Bots" or the "Service"):
 
@@ -64,7 +64,14 @@ Data is stored in databases on the servers that host the Bots and is only access
 
 Data is kept while you use the Bots so your progress and statistics are preserved. You can stop the Bots from collecting new data at any time by not using them.
 
-The pet assistant of Army Helper is the feature that stores your data. You can delete all of it yourself at any time with the `tdelete` command (`t` is the default prefix; use your server's prefix if it was changed).
+You can delete the data Army Helper stores about you yourself, at any time, with the `/delete-data` slash command. It covers all of its modules: pets and settings, dungeon and arena lists and statistics, galaxy modules and position, duels and alts, highlights and reminders.
+
+`/delete-data` does not remove:
+
+- guilds registered in a server, which belong to that server (they are removed with `/guild delete`);
+- active warnings, until they expire;
+- your Army Level data (see below); and
+- the galaxy locations you discovered, which stay on the shared map without your user ID.
 
 For any other data, you can request deletion by emailing the contact below with your Discord user ID; requests are handled within 30 days.
 
