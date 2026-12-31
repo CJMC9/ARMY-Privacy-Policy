@@ -4,11 +4,7 @@ These Terms of Service and Privacy Policy apply to all the Discord bots operated
 
 | Bot | What it does |
 |---|---|
-| **Army Dungeons** | Solves EPIC RPG end-game dungeons (D10, D12, D13, D14, D15). |
-| **Army Level** | Server leveling (XP and level roles), leaderboards and private squad channels. |
-| **Boosted List** | Arena and miniboss sign-up lists, and miniboss giveaways. |
-| **Army Tracker** | EPIC RPG statistics, quests, shop, profiles and leaderboards. |
-| **Army Helper** | Utilities (enchant mute, highlights, calculators), dungeon/arena/galaxy lists, pet assistant and duel/guild tracking. |
+| **Army Helper** | Utilities, dungeon/arena/galaxy lists, pet assistant, duel/guild tracking and EPIC RPG end-game dungeon solver (D10, D12, D13, D14, D15).|
 
 # Terms of Service
 
@@ -34,25 +30,24 @@ This Privacy Policy informs you of our policies about the information collected 
 ### The information we collect
 
 - **Discord account data**: user ID, username, display name and server nickname.
-- **Server data**: server (guild) IDs, channel IDs, and the roles you have in servers where the Bots are used (for example level, donor or booster roles), used to unlock features and perks.
-- **Game data**: statistics extracted from EPIC RPG commands and replies, such as command counts, drops, XP, levels, pets, duels, dungeons, arena and miniboss participation, quests and cooldowns.
-- **Feature settings you provide**: for example highlight keywords, reminder settings, private channel owners/members, and marriage/partner settings.
-- **Server activity logs**: in the RPG Army server only, which invite was used when a member joins, and server boost start/end.
+- **Server data**: server (guild) IDs your EPIC RPG is registered at.
+- **Game data**: statistics extracted from EPIC RPG commands and replies, such as pets, duels, dungeons, arena and miniboss participation, quests and cooldowns.
+- **Feature settings you provide**: for example, reminder settings, marriage/partner settings.
 
 ### Message content
 
 The Bots read the content of messages in the channels they can see **only** to:
 
-- detect EPIC RPG commands you type (for example `rpg hunt`, `rpg dungeon`) and the Bots' own text commands; and
+- detect EPIC RPG commands you type (for example `/inventory`, `/dungeon`) and the Bots' own text commands; and
 - read the replies of the EPIC RPG bot (text and embeds) to extract the game values listed above.
 
-Message text is processed in memory and **is not stored**; only the extracted values (numbers, item names, IDs) are saved. Highlights compare messages against the keywords you configured and notify you, without storing the message.
+Message text is processed in memory and **is not stored**; only the extracted values (numbers, item names, IDs) are saved.
 
 Message content and all other data are **not** used to train machine learning or AI models.
 
 ### How we use your information
 
-This information is used only to provide the functionality of the Bots: solving dungeons, tracking statistics and game progress, levels and roles, lists and giveaways, reminders, and leaderboards.
+This information is used only to provide the functionality of the Bots: solving dungeons, tracking statistics and game progress, lists and giveaways, reminders, and leaderboards.
 
 Usernames, display names or server nicknames may be displayed in leaderboards and other features of the Bots, which all users have access to.
 
@@ -64,13 +59,12 @@ Data is stored in databases on the servers that host the Bots and is only access
 
 Data is kept while you use the Bots so your progress and statistics are preserved. You can stop the Bots from collecting new data at any time by not using them.
 
-You can delete the data Army Helper stores about you yourself, at any time, with the `/delete-data` slash command. It covers all of its modules: pets and settings, dungeon and arena lists and statistics, galaxy modules and position, duels and alts, highlights and reminders.
+You can delete the data Army Helper stores about you yourself, at any time, with the `/delete-data` slash command. It covers all of its modules: pets and settings, dungeon and arena lists and statistics, galaxy modules and position, duels and alts, and reminders.
 
 `/delete-data` does not remove:
 
 - guilds registered in a server, which belong to that server (they are removed with `/guild delete`);
-- active warnings, until they expire;
-- your Army Level data (see below); and
+- active warnings, until they expire; and
 - the galaxy locations you discovered, which stay on the shared map without your user ID.
 
 For any other data, you can request deletion by emailing the contact below with your Discord user ID; requests are handled within 30 days.
