@@ -41,7 +41,7 @@ The Bots read the content of messages in the channels they can see **only** to:
 - detect EPIC RPG commands you type (for example `/inventory`, `/dungeon`) and the Bots' own text commands; and
 - read the replies of the EPIC RPG bot (text and embeds) to extract the game values listed above.
 
-Message text is processed in memory and **is not stored**; only the extracted values (numbers, item names, IDs) are saved.
+Most message text is processed in memory and discarded; only the extracted values (numbers, item names, IDs), your settings and the links or images you submit as duel proof are saved.
 
 Message content and all other data are **not** used to train machine learning or AI models.
 
